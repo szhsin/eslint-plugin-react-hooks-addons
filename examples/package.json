@@ -9,7 +9,7 @@
     "eslint-config-prettier": "^10.2.0",
     "eslint-plugin-react-hooks": "^7.1.1",
     "eslint-plugin-react-hooks-addons": "file:..",
-    "globals": "^17.15.0",
-    "oxlint": "^1.97.0"
+    "globals": "^17.15.1",
+    "oxlint": "^1.100.0"
   }
 }
